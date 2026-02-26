@@ -1,88 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.13.2 on win32)" generated="2026-02-17T00:14:19.346608" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.13.2 on win32)" generated="2026-02-26T21:06:19.253224" rpa="false" schemaversion="5">
 <suite id="s1" name="LoginTest" source="C:\Users\Admin\PythonProject3\TestCases\LoginTest.robot">
-<test id="s1-t1" name="LoginTest" line="11">
+<test id="s1-t1" name="LoginTest" line="10">
 <kw name="Open My Browser" owner="Loginkeywords">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-02-17T00:14:19.494756" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com/'.</msg>
+<msg time="2026-02-26T21:06:19.524834" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com'.</msg>
 <arg>${siteUrl}</arg>
 <arg>${Browser}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-02-17T00:14:19.494568" elapsed="8.430233"/>
+<status status="PASS" start="2026-02-26T21:06:19.524637" elapsed="11.847245"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-02-17T00:14:27.925217" elapsed="0.021587"/>
+<status status="PASS" start="2026-02-26T21:06:31.372988" elapsed="0.039302"/>
 </kw>
 <arg>${siteUrl}</arg>
 <arg>${Browser}</arg>
-<status status="PASS" start="2026-02-17T00:14:19.493802" elapsed="8.453237"/>
+<status status="PASS" start="2026-02-26T21:06:19.523558" elapsed="11.888865"/>
 </kw>
 <kw name="Enter Signup" owner="Loginkeywords">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-17T00:14:27.948467" level="INFO">Clicking element '//a[contains(@href,"/login")]'.</msg>
+<msg time="2026-02-26T21:06:31.413465" level="INFO">Clicking element '//a[contains(@href,"/login")]'.</msg>
 <arg>${signup}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-17T00:14:27.948101" elapsed="2.863865"/>
+<status status="PASS" start="2026-02-26T21:06:31.413074" elapsed="1.610002"/>
 </kw>
-<status status="PASS" start="2026-02-17T00:14:27.947756" elapsed="2.864347"/>
+<status status="PASS" start="2026-02-26T21:06:31.412803" elapsed="1.610511"/>
 </kw>
 <kw name="Wait Until Page Contains" owner="SeleniumLibrary">
 <arg>New User Signup!</arg>
 <arg>10</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-17T00:14:30.812389" elapsed="0.011590"/>
+<status status="PASS" start="2026-02-26T21:06:33.023953" elapsed="0.022276"/>
 </kw>
 <kw name="Enter Username" owner="Loginkeywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-17T00:14:30.825606" level="INFO">Typing text 'Ramesh Singh' into text field '//input[contains(@type,"text")]'.</msg>
+<msg time="2026-02-26T21:06:33.047182" level="INFO">Typing text 'Ramesh Singh' into text field '//input[contains(@type,"text")]'.</msg>
 <arg>${input_name}</arg>
 <arg>${username}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-17T00:14:30.825148" elapsed="0.077772"/>
+<status status="PASS" start="2026-02-26T21:06:33.047010" elapsed="0.104175"/>
 </kw>
 <arg>Ramesh Singh</arg>
-<status status="PASS" start="2026-02-17T00:14:30.824577" elapsed="0.078510"/>
+<status status="PASS" start="2026-02-26T21:06:33.046755" elapsed="0.104925"/>
 </kw>
 <kw name="Enter Email" owner="Loginkeywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-17T00:14:30.905083" level="INFO">Typing text 'rameshsingh@gmail.com' into text field '//div[contains(@class,"signup-form")]//child::input[contains(@placeholder,"Email Address")]'.</msg>
+<msg time="2026-02-26T21:06:33.152692" level="INFO">Typing text 'rameshsingh@gmail.comstatus' into text field '//div[contains(@class,"signup-form")]//child::input[contains(@placeholder,"Email Address")]'.</msg>
 <arg>${input_email}</arg>
 <arg>${email}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-17T00:14:30.904791" elapsed="0.062190"/>
+<status status="PASS" start="2026-02-26T21:06:33.152436" elapsed="0.110222"/>
 </kw>
-<arg>rameshsingh@gmail.com</arg>
-<status status="PASS" start="2026-02-17T00:14:30.903624" elapsed="0.063538"/>
+<arg>rameshsingh@gmail.comstatus</arg>
+<status status="PASS" start="2026-02-26T21:06:33.152081" elapsed="0.110750"/>
 </kw>
 <kw name="Enter Login" owner="Loginkeywords">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-17T00:14:30.969027" level="INFO">Clicking element '//button[contains(text(),"Signup")]'.</msg>
+<msg time="2026-02-26T21:06:33.263592" level="INFO">Clicking element '//button[contains(text(),"Signup")]'.</msg>
 <arg>${signuplogin}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-17T00:14:30.968761" elapsed="0.043249"/>
+<status status="PASS" start="2026-02-26T21:06:33.263413" elapsed="1.853080"/>
 </kw>
-<status status="PASS" start="2026-02-17T00:14:30.968258" elapsed="0.043938"/>
+<status status="PASS" start="2026-02-26T21:06:33.263167" elapsed="1.853512"/>
 </kw>
 <kw name="Close my browser" owner="Loginkeywords">
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-17T00:14:31.013226" elapsed="2.144783"/>
+<status status="PASS" start="2026-02-26T21:06:35.117455" elapsed="2.166286"/>
 </kw>
-<status status="PASS" start="2026-02-17T00:14:31.012704" elapsed="2.145530"/>
+<status status="PASS" start="2026-02-26T21:06:35.117055" elapsed="2.166914"/>
 </kw>
-<status status="PASS" start="2026-02-17T00:14:19.493174" elapsed="13.665678"/>
+<kw name="hjkjhjkj">
+<msg time="2026-02-26T21:06:37.287734" level="FAIL">No keyword with name 'hjkjhjkj' found.</msg>
+<status status="FAIL" start="2026-02-26T21:06:37.287607" elapsed="0.000250">No keyword with name 'hjkjhjkj' found.</status>
+</kw>
+<status status="FAIL" start="2026-02-26T21:06:19.522784" elapsed="17.765922">No keyword with name 'hjkjhjkj' found.</status>
 </test>
-<status status="PASS" start="2026-02-17T00:14:19.348542" elapsed="13.812041"/>
+<status status="FAIL" start="2026-02-26T21:06:19.254801" elapsed="18.035548"/>
 </suite>
 <statistics>
 <total>
-<stat pass="1" fail="0" skip="0">All Tests</stat>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="LoginTest" id="s1" pass="1" fail="0" skip="0">LoginTest</stat>
+<stat name="LoginTest" id="s1" pass="0" fail="1" skip="0">LoginTest</stat>
 </suite>
 </statistics>
 <errors>
