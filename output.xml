@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.2 on win32)" generated="2026-02-17T00:14:19.346608" rpa="false" schemaversion="5">
+<suite id="s1" name="LoginTest" source="C:\Users\Admin\PythonProject3\TestCases\LoginTest.robot">
+<test id="s1-t1" name="LoginTest" line="11">
+<kw name="Open My Browser" owner="Loginkeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-17T00:14:19.494756" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com/'.</msg>
+<arg>${siteUrl}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-17T00:14:19.494568" elapsed="8.430233"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-17T00:14:27.925217" elapsed="0.021587"/>
+</kw>
+<arg>${siteUrl}</arg>
+<arg>${Browser}</arg>
+<status status="PASS" start="2026-02-17T00:14:19.493802" elapsed="8.453237"/>
+</kw>
+<kw name="Enter Signup" owner="Loginkeywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-17T00:14:27.948467" level="INFO">Clicking element '//a[contains(@href,"/login")]'.</msg>
+<arg>${signup}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-17T00:14:27.948101" elapsed="2.863865"/>
+</kw>
+<status status="PASS" start="2026-02-17T00:14:27.947756" elapsed="2.864347"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>New User Signup!</arg>
+<arg>10</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-17T00:14:30.812389" elapsed="0.011590"/>
+</kw>
+<kw name="Enter Username" owner="Loginkeywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-17T00:14:30.825606" level="INFO">Typing text 'Ramesh Singh' into text field '//input[contains(@type,"text")]'.</msg>
+<arg>${input_name}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-17T00:14:30.825148" elapsed="0.077772"/>
+</kw>
+<arg>Ramesh Singh</arg>
+<status status="PASS" start="2026-02-17T00:14:30.824577" elapsed="0.078510"/>
+</kw>
+<kw name="Enter Email" owner="Loginkeywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-17T00:14:30.905083" level="INFO">Typing text 'rameshsingh@gmail.com' into text field '//div[contains(@class,"signup-form")]//child::input[contains(@placeholder,"Email Address")]'.</msg>
+<arg>${input_email}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-17T00:14:30.904791" elapsed="0.062190"/>
+</kw>
+<arg>rameshsingh@gmail.com</arg>
+<status status="PASS" start="2026-02-17T00:14:30.903624" elapsed="0.063538"/>
+</kw>
+<kw name="Enter Login" owner="Loginkeywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-17T00:14:30.969027" level="INFO">Clicking element '//button[contains(text(),"Signup")]'.</msg>
+<arg>${signuplogin}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-17T00:14:30.968761" elapsed="0.043249"/>
+</kw>
+<status status="PASS" start="2026-02-17T00:14:30.968258" elapsed="0.043938"/>
+</kw>
+<kw name="Close my browser" owner="Loginkeywords">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-17T00:14:31.013226" elapsed="2.144783"/>
+</kw>
+<status status="PASS" start="2026-02-17T00:14:31.012704" elapsed="2.145530"/>
+</kw>
+<status status="PASS" start="2026-02-17T00:14:19.493174" elapsed="13.665678"/>
+</test>
+<status status="PASS" start="2026-02-17T00:14:19.348542" elapsed="13.812041"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="LoginTest" id="s1" pass="1" fail="0" skip="0">LoginTest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
