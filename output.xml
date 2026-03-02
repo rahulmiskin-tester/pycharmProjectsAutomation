@@ -1,94 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.13.2 on win32)" generated="2026-02-26T21:06:19.253224" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.13.2 on win32)" generated="2026-03-03T00:50:02.071617" rpa="false" schemaversion="5">
 <suite id="s1" name="LoginTest" source="C:\Users\Admin\PythonProject3\TestCases\LoginTest.robot">
-<test id="s1-t1" name="LoginTest" line="10">
-<kw name="Open My Browser" owner="Loginkeywords">
+<kw name="Open My Browser" owner="Loginkeywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-02-26T21:06:19.524834" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com'.</msg>
+<msg time="2026-03-03T00:50:02.218446" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com'.</msg>
 <arg>${siteUrl}</arg>
 <arg>${Browser}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-02-26T21:06:19.524637" elapsed="11.847245"/>
+<status status="PASS" start="2026-03-03T00:50:02.218021" elapsed="5.291997"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-02-26T21:06:31.372988" elapsed="0.039302"/>
+<status status="PASS" start="2026-03-03T00:50:07.510349" elapsed="0.031333"/>
 </kw>
-<arg>${siteUrl}</arg>
+<arg>${siteurl}</arg>
 <arg>${Browser}</arg>
-<status status="PASS" start="2026-02-26T21:06:19.523558" elapsed="11.888865"/>
+<status status="PASS" start="2026-03-03T00:50:02.216971" elapsed="5.325447"/>
 </kw>
-<kw name="Enter Signup" owner="Loginkeywords">
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-26T21:06:31.413465" level="INFO">Clicking element '//a[contains(@href,"/login")]'.</msg>
-<arg>${signup}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-26T21:06:31.413074" elapsed="1.610002"/>
+<test id="s1-t1" name="contact us form" line="19">
+<kw name="Verify Home Page" owner="Loginkeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-03-03T00:50:07.545140" level="FAIL">Variable '${home_page}' not found.</msg>
+<arg>${home_page}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-03-03T00:50:07.544202" elapsed="0.001010">Variable '${home_page}' not found.</status>
 </kw>
-<status status="PASS" start="2026-02-26T21:06:31.412803" elapsed="1.610511"/>
+<status status="FAIL" start="2026-03-03T00:50:07.543832" elapsed="0.001591">Variable '${home_page}' not found.</status>
 </kw>
-<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
-<arg>New User Signup!</arg>
-<arg>10</arg>
-<doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-26T21:06:33.023953" elapsed="0.022276"/>
+<kw name="Click On Contact" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.545761" elapsed="0.000052"/>
 </kw>
-<kw name="Enter Username" owner="Loginkeywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-26T21:06:33.047182" level="INFO">Typing text 'Ramesh Singh' into text field '//input[contains(@type,"text")]'.</msg>
-<arg>${input_name}</arg>
-<arg>${username}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-26T21:06:33.047010" elapsed="0.104175"/>
+<kw name="Verify Home Page" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.546114" elapsed="0.000041"/>
 </kw>
-<arg>Ramesh Singh</arg>
-<status status="PASS" start="2026-02-26T21:06:33.046755" elapsed="0.104925"/>
+<kw name="Verify Get In Touch" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.546420" elapsed="0.000037"/>
 </kw>
-<kw name="Enter Email" owner="Loginkeywords">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-26T21:06:33.152692" level="INFO">Typing text 'rameshsingh@gmail.comstatus' into text field '//div[contains(@class,"signup-form")]//child::input[contains(@placeholder,"Email Address")]'.</msg>
-<arg>${input_email}</arg>
-<arg>${email}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-26T21:06:33.152436" elapsed="0.110222"/>
+<kw name="Enter Data" owner="Loginkeywords">
+<arg>rahul</arg>
+<arg>rd@gmail.com</arg>
+<arg>marathi</arg>
+<arg>good</arg>
+<status status="NOT RUN" start="2026-03-03T00:50:07.546689" elapsed="0.000035"/>
 </kw>
-<arg>rameshsingh@gmail.comstatus</arg>
-<status status="PASS" start="2026-02-26T21:06:33.152081" elapsed="0.110750"/>
+<kw name="Upload The File" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.546953" elapsed="0.000029"/>
 </kw>
-<kw name="Enter Login" owner="Loginkeywords">
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-26T21:06:33.263592" level="INFO">Clicking element '//button[contains(text(),"Signup")]'.</msg>
-<arg>${signuplogin}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-26T21:06:33.263413" elapsed="1.853080"/>
+<kw name="Click On Submit" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.547166" elapsed="0.000033"/>
 </kw>
-<status status="PASS" start="2026-02-26T21:06:33.263167" elapsed="1.853512"/>
+<kw name="Handle Alert After Login" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.547347" elapsed="0.000025"/>
 </kw>
-<kw name="Close my browser" owner="Loginkeywords">
+<kw name="Click On Home" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.547552" elapsed="0.000021"/>
+</kw>
+<kw name="Verify Home" owner="Loginkeywords">
+<status status="NOT RUN" start="2026-03-03T00:50:07.547766" elapsed="0.000029"/>
+</kw>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-03-03T00:50:07.542783" elapsed="0.005359">Variable '${home_page}' not found.</status>
+</test>
+<kw name="Close my browser" owner="Loginkeywords" type="TEARDOWN">
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-26T21:06:35.117455" elapsed="2.166286"/>
+<status status="PASS" start="2026-03-03T00:50:07.549491" elapsed="2.150998"/>
 </kw>
-<status status="PASS" start="2026-02-26T21:06:35.117055" elapsed="2.166914"/>
+<status status="PASS" start="2026-03-03T00:50:07.549219" elapsed="2.151526"/>
 </kw>
-<kw name="hjkjhjkj">
-<msg time="2026-02-26T21:06:37.287734" level="FAIL">No keyword with name 'hjkjhjkj' found.</msg>
-<status status="FAIL" start="2026-02-26T21:06:37.287607" elapsed="0.000250">No keyword with name 'hjkjhjkj' found.</status>
-</kw>
-<status status="FAIL" start="2026-02-26T21:06:19.522784" elapsed="17.765922">No keyword with name 'hjkjhjkj' found.</status>
-</test>
-<status status="FAIL" start="2026-02-26T21:06:19.254801" elapsed="18.035548"/>
+<status status="FAIL" start="2026-03-03T00:50:02.072749" elapsed="7.628096"/>
 </suite>
 <statistics>
 <total>
 <stat pass="0" fail="1" skip="0">All Tests</stat>
 </total>
 <tag>
+<stat pass="0" fail="1" skip="0">smoke</stat>
 </tag>
 <suite>
 <stat name="LoginTest" id="s1" pass="0" fail="1" skip="0">LoginTest</stat>
 </suite>
 </statistics>
 <errors>
+<msg time="2026-03-03T00:50:02.215121" level="ERROR">Error in file 'C:\Users\Admin\PythonProject3\Resources\Loginkeywords.robot' on line 3: Processing variable file 'C:\Users\Admin\PythonProject3\PageObject\Locators.py' failed: Importing variable file 'C:\Users\Admin\PythonProject3\PageObject\Locators.py' failed: SyntaxError: invalid syntax (Locators.py, line 18)
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Admin\PythonProject3\PageObject
+  C:\Users\Admin\PythonProject3\.venv\Scripts\robot.exe
+  C:\Users\Admin\PythonProject3\.venv\Scripts\python313.zip
+  C:\Users\Admin\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\Admin\AppData\Local\Programs\Python\Python313
+  C:\Users\Admin\PythonProject3\.venv
+  C:\Users\Admin\PythonProject3\.venv\Lib\site-packages</msg>
 </errors>
 </robot>
